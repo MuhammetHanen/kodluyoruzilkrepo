@@ -1,2 +1,3 @@
 # kodluyoruzilkrepo
-Kodluyoruz Eğitimi kapsamında açtığım ilk repo
+## Kodluyoruz Eğitimi kapsamında açtığım ilk repo
+***Basit bir html kodu yazdım.***
